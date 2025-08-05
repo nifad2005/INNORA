@@ -40,7 +40,7 @@ export default function Home() {
       <header className="container mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="flex items-center gap-2">
           <Sparkles className="w-8 h-8 text-primary" />
-          <h1 className="text-2xl font-bold">Innora Solutions Hub</h1>
+          <h1 className="text-2xl font-bold">Innora</h1>
         </div>
       </header>
 
@@ -86,7 +86,7 @@ export default function Home() {
       </main>
 
       <footer className="container mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} Innora Solutions Hub. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Innora. All rights reserved.</p>
       </footer>
     </div>
   );

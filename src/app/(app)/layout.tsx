@@ -33,7 +33,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
             <Button variant="ghost" asChild className="h-auto w-full justify-start p-2">
               <Link href="/">
                 <Sparkles className="h-7 w-7 text-primary" />
-                <span className="text-xl font-bold ml-2">Innora Hub</span>
+                <span className="text-xl font-bold ml-2">Innora</span>
               </Link>
             </Button>
           </SidebarHeader>
