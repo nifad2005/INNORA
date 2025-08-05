@@ -18,7 +18,7 @@ async function handleAction<TInput, TOutput>(
   }
 }
 
-export const generateBusinessSolutionAction = (input: BusinessSolutionInput) => handleAction(input, generateBusinessSolution);
-export const generateMindsetCoachingAction = (input: GenerateMindsetInput) => handleAction(input, generateMindsetCoaching);
-export const creativeSolutionBrainstormerAction = (input: CreativeSolutionBrainstormerInput) => handleAction(input, creativeSolutionBrainstormer);
-export const futurePlanningForecasterAction = (input: FuturePlanningForecasterInput) => handleAction(input, futurePlanningForecaster);
+export const generateBusinessSolutionAction = async (input: BusinessSolutionInput) => handleAction(input, generateBusinessSolution);
+export const generateMindsetCoachingAction = async (input: GenerateMindsetInput) => handleAction(input, generateMindsetCoaching);
+export const creativeSolutionBrainstormerAction = async (input: CreativeSolutionBrainstormerInput) => handleAction(input, creativeSolutionBrainstormer);
+export const futurePlanningForecasterAction = async (input: FuturePlanningForecasterInput) => handleAction(input, futurePlanningForecaster);
